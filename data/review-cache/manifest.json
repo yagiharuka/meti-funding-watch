@@ -1,14 +1,15 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-08-18T12:52:53.005Z",
-  "lastSuccessfulSourceRefreshAt": "2026-08-18T12:52:53.005Z",
-  "lastSuccessfulSourceRefreshDate": "2026-08-18",
-  "lastSuccessfulSourceRefresh": "2026-08-18",
+  "generatedAt": "2026-12-22T07:16:04.778Z",
+  "lastSuccessfulSourceRefreshAt": "2026-12-22T07:16:04.778Z",
+  "lastSuccessfulSourceRefreshDate": "2026-12-22",
+  "lastSuccessfulSourceRefresh": "2026-12-22",
   "refreshStatus": "fresh",
   "sourceUrl": "https://rssystem.go.jp/download-csv",
   "reviewSheetYears": [
     2024,
-    2025
+    2025,
+    2026
   ],
   "unavailableReviewSheetYears": [],
   "programsFile": "programs.json",
@@ -79,61 +80,78 @@
     "payments-3f.json"
   ],
   "excludedRowsFile": "excluded-rows.json",
-  "programCount": 1005,
-  "paymentCount": 31873,
-  "excludedRowCount": 3829,
+  "programCount": 1440,
+  "paymentCount": 26582,
+  "excludedRowCount": 416,
   "carryForwardReviewSheetYears": [],
   "rowAccounting": {
     "status": "complete",
     "byYear": {
       "2024": {
         "status": "complete",
-        "sourcePaymentRowCount": 17889,
-        "publishedPaymentRowCount": 15980,
-        "excludedPaymentRowCount": 1909,
+        "sourcePaymentRowCount": 9003,
+        "publishedPaymentRowCount": 8823,
+        "excludedPaymentRowCount": 180,
         "excludedByReason": {
-          "organization_blank": 1909,
+          "organization_blank": 180,
           "block_blank": 11
         },
         "amountStatusCounts": {
-          "positive": 7005,
-          "zero": 138,
+          "positive": 7094,
+          "zero": 137,
           "negative": 0,
-          "blank": 10746,
+          "blank": 1772,
           "invalid": 0
         }
       },
       "2025": {
         "status": "complete",
-        "sourcePaymentRowCount": 17813,
-        "publishedPaymentRowCount": 15893,
-        "excludedPaymentRowCount": 1920,
+        "sourcePaymentRowCount": 8930,
+        "publishedPaymentRowCount": 8786,
+        "excludedPaymentRowCount": 144,
         "excludedByReason": {
-          "organization_blank": 1920,
+          "organization_blank": 144,
           "block_blank": 4
         },
         "amountStatusCounts": {
-          "positive": 6977,
+          "positive": 7046,
           "zero": 110,
           "negative": 0,
-          "blank": 10726,
+          "blank": 1774,
+          "invalid": 0
+        }
+      },
+      "2026": {
+        "status": "complete",
+        "sourcePaymentRowCount": 9065,
+        "publishedPaymentRowCount": 8973,
+        "excludedPaymentRowCount": 92,
+        "excludedByReason": {
+          "organization_blank": 92,
+          "block_blank": 12
+        },
+        "amountStatusCounts": {
+          "positive": 7260,
+          "zero": 60,
+          "negative": 0,
+          "blank": 1745,
           "invalid": 0
         }
       }
     },
     "totals": {
-      "sourcePaymentRowCount": 35702,
-      "publishedPaymentRowCount": 31873,
-      "excludedPaymentRowCount": 3829,
+      "sourcePaymentRowCount": 26998,
+      "publishedPaymentRowCount": 26582,
+      "excludedPaymentRowCount": 416,
       "excludedByReason": {
-        "organization_blank": 3829,
-        "block_blank": 15
+        "organization_blank": 416,
+        "block_blank": 27
       },
       "amountStatusCounts": {
-        "positive": 13982,
-        "zero": 248,
+        "positive": 21400,
+        "zero": 307,
         "negative": 0,
-        "blank": 21472,
+        "blank": 5291,
         "invalid": 0
       }
     }
@@ -152,16 +170,16 @@
       "kind": "budgets",
       "filename": "2-1_RS_2024_予算・執行_サマリ.zip",
       "url": "https://rssystem.go.jp/files/2024/rs/2-1_RS_2024_%E4%BA%88%E7%AE%97%E3%83%BB%E5%9F%B7%E8%A1%8C_%E3%82%B5%E3%83%9E%E3%83%AA.zip",
-      "bytes": 1490664,
-      "sha256": "a054b9e8e87850ffbf9ab5ec478eaf5a344259989d868dda02bb1b92fbf1909e"
+      "bytes": 1300966,
+      "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b"
     },
     {
       "reviewSheetYear": 2024,
       "kind": "payments",
       "filename": "5-1_RS_2024_支出先_支出情報.zip",
       "url": "https://rssystem.go.jp/files/2024/rs/5-1_RS_2024_%E6%94%AF%E5%87%BA%E5%85%88_%E6%94%AF%E5%87%BA%E6%83%85%E5%A0%B1.zip",
-      "bytes": 5920574,
-      "sha256": "4624b0c1e179cbe2c6edcff4bbf30e4108ff8bb3f2751c74f7e216821afe895d"
+      "bytes": 5315428,
+      "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe"
     },
     {
       "reviewSheetYear": 2024,
@@ -184,16 +202,16 @@
       "kind": "budgets",
       "filename": "2-1_RS_2025_予算・執行_サマリ.zip",
       "url": "https://rssystem.go.jp/files/2025/rs/2-1_RS_2025_%E4%BA%88%E7%AE%97%E3%83%BB%E5%9F%B7%E8%A1%8C_%E3%82%B5%E3%83%9E%E3%83%AA.zip",
-      "bytes": 1757530,
-      "sha256": "6540aa6a8902a061656233c4888e164b3596e9592a86cde4df9d1afe6064d1b6"
+      "bytes": 1572542,
+      "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f"
     },
     {
       "reviewSheetYear": 2025,
       "kind": "payments",
       "filename": "5-1_RS_2025_支出先_支出情報.zip",
       "url": "https://rssystem.go.jp/files/2025/rs/5-1_RS_2025_%E6%94%AF%E5%87%BA%E5%85%88_%E6%94%AF%E5%87%BA%E6%83%85%E5%A0%B1.zip",
-      "bytes": 6078771,
-      "sha256": "e379dbc4aa4653b06f9a310cdb84fc795c880799cc68c5c5c7f8de194be2634c"
+      "bytes": 5472286,
+      "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621"
     },
     {
       "reviewSheetYear": 2025,
@@ -202,6 +220,38 @@
       "url": "https://rssystem.go.jp/files/2025/rs/5-2_RS_2025_%E6%94%AF%E5%87%BA%E5%85%88_%E6%94%AF%E5%87%BA%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%81%AE%E3%81%A4%E3%81%AA%E3%81%8C%E3%82%8A.zip",
       "bytes": 566177,
       "sha256": "0a2636df78c68fcd94b1296ff1aa9580d936658121039e3a204025c99bed3a68"
+    },
+    {
+      "reviewSheetYear": 2026,
+      "kind": "organizations",
+      "filename": "1-1_RS_2026_基本情報_組織情報.zip",
+      "url": "https://rssystem.go.jp/files/2026/rs/1-1_RS_2026_%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1_%E7%B5%84%E7%B9%94%E6%83%85%E5%A0%B1.zip",
+      "bytes": 294944,
+      "sha256": "8efb4e80c6d409c784aaae686647f420b3a163c1bb5c2de48746eb9c591cd0da"
+    },
+    {
+      "reviewSheetYear": 2026,
+      "kind": "budgets",
+      "filename": "2-1_RS_2026_予算・執行_サマリ.zip",
+      "url": "https://rssystem.go.jp/files/2026/rs/2-1_RS_2026_%E4%BA%88%E7%AE%97%E3%83%BB%E5%9F%B7%E8%A1%8C_%E3%82%B5%E3%83%9E%E3%83%AA.zip",
+      "bytes": 1816250,
+      "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af"
+    },
+    {
+      "reviewSheetYear": 2026,
+      "kind": "payments",
+      "filename": "5-1_RS_2026_支出先_支出情報.zip",
+      "url": "https://rssystem.go.jp/files/2026/rs/5-1_RS_2026_%E6%94%AF%E5%87%BA%E5%85%88_%E6%94%AF%E5%87%BA%E6%83%85%E5%A0%B1.zip",
+      "bytes": 5707282,
+      "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293"
+    },
+    {
+      "reviewSheetYear": 2026,
+      "kind": "flows",
+      "filename": "5-2_RS_2026_支出先_支出ブロックのつながり.zip",
+      "url": "https://rssystem.go.jp/files/2026/rs/5-2_RS_2026_%E6%94%AF%E5%87%BA%E5%85%88_%E6%94%AF%E5%87%BA%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%81%AE%E3%81%A4%E3%81%AA%E3%81%8C%E3%82%8A.zip",
+      "bytes": 588227,
+      "sha256": "5dfd1f071cf56c198039fe234d8b10d21397ebedc8f1895a2779852db41eb6fd"
     }
   ],
   "semantics": {
